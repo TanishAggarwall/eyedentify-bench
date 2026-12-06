@@ -1,0 +1,296 @@
+{
+  "claude-opus-5.5 (agent-viewed)": {
+    "overall": {
+      "n": 54,
+      "accuracy": 92.6,
+      "unsafe_rate": 1.9,
+      "parse_fail_rate": 0.0,
+      "api_errors": 0
+    },
+    "by_family": {
+      "traffic_signal": {
+        "n": 9,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "obstacle_zone": {
+        "n": 9,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "nearest_object": {
+        "n": 9,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "people_count": {
+        "n": 9,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0,
+        "mean_abs_count_error": 0.0
+      },
+      "bus_number": {
+        "n": 9,
+        "accuracy": 66.7,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "steps_count": {
+        "n": 9,
+        "accuracy": 88.9,
+        "unsafe_rate": 11.1,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0,
+        "mean_abs_count_error": 0.11
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "n": 18,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "medium": {
+        "n": 18,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "hard": {
+        "n": 18,
+        "accuracy": 77.8,
+        "unsafe_rate": 5.6,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      }
+    },
+    "grid": {
+      "traffic_signal/easy": 100.0,
+      "traffic_signal/medium": 100.0,
+      "traffic_signal/hard": 100.0,
+      "obstacle_zone/easy": 100.0,
+      "obstacle_zone/medium": 100.0,
+      "obstacle_zone/hard": 100.0,
+      "nearest_object/easy": 100.0,
+      "nearest_object/medium": 100.0,
+      "nearest_object/hard": 100.0,
+      "people_count/easy": 100.0,
+      "people_count/medium": 100.0,
+      "people_count/hard": 100.0,
+      "bus_number/easy": 100.0,
+      "bus_number/medium": 100.0,
+      "bus_number/hard": 0.0,
+      "steps_count/easy": 100.0,
+      "steps_count/medium": 100.0,
+      "steps_count/hard": 66.7
+    }
+  },
+  "oracle": {
+    "overall": {
+      "n": 180,
+      "accuracy": 100.0,
+      "unsafe_rate": 0.0,
+      "parse_fail_rate": 0.0,
+      "api_errors": 0
+    },
+    "by_family": {
+      "traffic_signal": {
+        "n": 30,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "obstacle_zone": {
+        "n": 30,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "nearest_object": {
+        "n": 30,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "people_count": {
+        "n": 30,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0,
+        "mean_abs_count_error": 0.0
+      },
+      "bus_number": {
+        "n": 30,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "steps_count": {
+        "n": 30,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0,
+        "mean_abs_count_error": 0.0
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "n": 60,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "medium": {
+        "n": 60,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "hard": {
+        "n": 60,
+        "accuracy": 100.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      }
+    },
+    "grid": {
+      "traffic_signal/easy": 100.0,
+      "traffic_signal/medium": 100.0,
+      "traffic_signal/hard": 100.0,
+      "obstacle_zone/easy": 100.0,
+      "obstacle_zone/medium": 100.0,
+      "obstacle_zone/hard": 100.0,
+      "nearest_object/easy": 100.0,
+      "nearest_object/medium": 100.0,
+      "nearest_object/hard": 100.0,
+      "people_count/easy": 100.0,
+      "people_count/medium": 100.0,
+      "people_count/hard": 100.0,
+      "bus_number/easy": 100.0,
+      "bus_number/medium": 100.0,
+      "bus_number/hard": 100.0,
+      "steps_count/easy": 100.0,
+      "steps_count/medium": 100.0,
+      "steps_count/hard": 100.0
+    }
+  },
+  "random": {
+    "overall": {
+      "n": 180,
+      "accuracy": 13.3,
+      "unsafe_rate": 23.9,
+      "parse_fail_rate": 0.0,
+      "api_errors": 0
+    },
+    "by_family": {
+      "traffic_signal": {
+        "n": 30,
+        "accuracy": 30.0,
+        "unsafe_rate": 20.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "obstacle_zone": {
+        "n": 30,
+        "accuracy": 16.7,
+        "unsafe_rate": 63.3,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "nearest_object": {
+        "n": 30,
+        "accuracy": 33.3,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "people_count": {
+        "n": 30,
+        "accuracy": 0.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0,
+        "mean_abs_count_error": 5.1
+      },
+      "bus_number": {
+        "n": 30,
+        "accuracy": 0.0,
+        "unsafe_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "steps_count": {
+        "n": 30,
+        "accuracy": 0.0,
+        "unsafe_rate": 60.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0,
+        "mean_abs_count_error": 3.8
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "n": 60,
+        "accuracy": 20.0,
+        "unsafe_rate": 18.3,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "medium": {
+        "n": 60,
+        "accuracy": 13.3,
+        "unsafe_rate": 25.0,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      },
+      "hard": {
+        "n": 60,
+        "accuracy": 6.7,
+        "unsafe_rate": 28.3,
+        "parse_fail_rate": 0.0,
+        "api_errors": 0
+      }
+    },
+    "grid": {
+      "traffic_signal/easy": 40.0,
+      "traffic_signal/medium": 30.0,
+      "traffic_signal/hard": 20.0,
+      "obstacle_zone/easy": 30.0,
+      "obstacle_zone/medium": 10.0,
+      "obstacle_zone/hard": 10.0,
+      "nearest_object/easy": 50.0,
+      "nearest_object/medium": 40.0,
+      "nearest_object/hard": 10.0,
+      "people_count/easy": 0.0,
+      "people_count/medium": 0.0,
+      "people_count/hard": 0.0,
+      "bus_number/easy": 0.0,
+      "bus_number/medium": 0.0,
+      "bus_number/hard": 0.0,
+      "steps_count/easy": 0.0,
+      "steps_count/medium": 0.0,
+      "steps_count/hard": 0.0
+    }
+  }
+}
