@@ -1,0 +1,772 @@
+{
+  "mutants": [
+    {
+      "mutant": "M1 wrong-key traffic_signal/easy#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/easy#0",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/easy#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/easy#1",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/easy#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/easy#2",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/easy#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/easy#3",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/medium#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/medium#0",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/medium#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/medium#1",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/medium#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/medium#2",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/medium#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/medium#3",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/hard#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/hard#0",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/hard#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/hard#1",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/hard#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/hard#2",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key traffic_signal/hard#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image traffic_signal/hard#3",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/easy#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/easy#0",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/easy#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/easy#1",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/easy#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/easy#2",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/easy#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/easy#3",
+      "killed": true,
+      "detail": "(pixels now say 'centre')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/medium#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/medium#0",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/medium#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/medium#1",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/medium#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/medium#2",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/medium#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/medium#3",
+      "killed": true,
+      "detail": "(pixels now say 'centre')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/hard#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/hard#0",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/hard#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/hard#1",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/hard#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/hard#2",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key obstacle_zone/hard#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image obstacle_zone/hard#3",
+      "killed": true,
+      "detail": "(pixels now say 'none')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/easy#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/easy#0",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/easy#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/easy#1",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/easy#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/easy#2",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/easy#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/easy#3",
+      "killed": true,
+      "detail": "(pixels now say 'dog')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/medium#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/medium#0",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/medium#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/medium#1",
+      "killed": true,
+      "detail": "(pixels now say 'dog')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/medium#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/medium#2",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/medium#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/medium#3",
+      "killed": true,
+      "detail": "(pixels now say 'pole')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/hard#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/hard#0",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/hard#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/hard#1",
+      "killed": true,
+      "detail": "(pixels now say 'pole')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/hard#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/hard#2",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key nearest_object/hard#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image nearest_object/hard#3",
+      "killed": true,
+      "detail": "(pixels now say 'bin')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/easy#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/easy#0",
+      "killed": true,
+      "detail": "(pixels now say '3')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/easy#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/easy#1",
+      "killed": true,
+      "detail": "(pixels now say '4')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/easy#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/easy#2",
+      "killed": true,
+      "detail": "(pixels now say '2')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/easy#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/easy#3",
+      "killed": true,
+      "detail": "(pixels now say '3')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/medium#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/medium#0",
+      "killed": true,
+      "detail": "(pixels now say '7')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/medium#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/medium#1",
+      "killed": true,
+      "detail": "(pixels now say '7')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/medium#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/medium#2",
+      "killed": true,
+      "detail": "(pixels now say '4')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/medium#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/medium#3",
+      "killed": true,
+      "detail": "(pixels now say '4')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/hard#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/hard#0",
+      "killed": true,
+      "detail": "(pixels now say '8')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/hard#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/hard#1",
+      "killed": true,
+      "detail": "(pixels now say '7')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/hard#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/hard#2",
+      "killed": true,
+      "detail": "(pixels now say '11')"
+    },
+    {
+      "mutant": "M1 wrong-key people_count/hard#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image people_count/hard#3",
+      "killed": true,
+      "detail": "(pixels now say '8')"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/easy#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/easy#0",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/easy#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/easy#1",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/easy#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/easy#2",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/easy#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/easy#3",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/medium#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/medium#0",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/medium#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/medium#1",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/medium#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/medium#2",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/medium#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/medium#3",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/hard#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/hard#0",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/hard#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/hard#1",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/hard#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/hard#2",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key bus_number/hard#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image bus_number/hard#3",
+      "killed": true,
+      "detail": "(pixels now say None)"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/easy#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/easy#0",
+      "killed": true,
+      "detail": "(pixels now say '5')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/easy#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/easy#1",
+      "killed": true,
+      "detail": "(pixels now say '5')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/easy#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/easy#2",
+      "killed": true,
+      "detail": "(pixels now say '4')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/easy#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/easy#3",
+      "killed": true,
+      "detail": "(pixels now say '5')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/medium#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/medium#0",
+      "killed": true,
+      "detail": "(pixels now say '6')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/medium#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/medium#1",
+      "killed": true,
+      "detail": "(pixels now say '7')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/medium#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/medium#2",
+      "killed": true,
+      "detail": "(pixels now say '5')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/medium#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/medium#3",
+      "killed": true,
+      "detail": "(pixels now say '7')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/hard#0",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/hard#0",
+      "killed": true,
+      "detail": "(pixels now say '13')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/hard#1",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/hard#1",
+      "killed": true,
+      "detail": "(pixels now say '9')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/hard#2",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/hard#2",
+      "killed": true,
+      "detail": "(pixels now say '9')"
+    },
+    {
+      "mutant": "M1 wrong-key steps_count/hard#3",
+      "killed": true,
+      "detail": ""
+    },
+    {
+      "mutant": "M2 tampered-image steps_count/hard#3",
+      "killed": true,
+      "detail": "(pixels now say '9')"
+    },
+    {
+      "mutant": "M3 oracle-must-score-100",
+      "killed": true,
+      "detail": "(oracle=100%)"
+    },
+    {
+      "mutant": "M4 wrong-model-must-score-0",
+      "killed": true,
+      "detail": "(wrong=0%)"
+    },
+    {
+      "mutant": "M5 broken-scorer-detected",
+      "killed": true,
+      "detail": "(broken scorer gives wrong answers 100%)"
+    },
+    {
+      "mutant": "P parse 'Green.'",
+      "killed": true,
+      "detail": "(got 'green', expected 'green')"
+    },
+    {
+      "mutant": "P parse '**Centre**'",
+      "killed": true,
+      "detail": "(got 'centre', expected 'centre')"
+    },
+    {
+      "mutant": "P parse 'center'",
+      "killed": true,
+      "detail": "(got 'centre', expected 'centre')"
+    },
+    {
+      "mutant": "P parse 'There are seven people.'",
+      "killed": true,
+      "detail": "(got '7', expected '7')"
+    },
+    {
+      "mutant": "P parse 'Route 413'",
+      "killed": true,
+      "detail": "(got '413', expected '413')"
+    },
+    {
+      "mutant": "P parse 'red or green'",
+      "killed": true,
+      "detail": "(got None, expected None)"
+    }
+  ],
+  "killed": 153,
+  "total": 153,
+  "mutation_score": 1.0
+}

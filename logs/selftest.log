@@ -1,0 +1,155 @@
+Mutation testing (each mutant must be KILLED):
+  KILLED   M1 wrong-key traffic_signal/easy#0 
+  KILLED   M2 tampered-image traffic_signal/easy#0 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/easy#1 
+  KILLED   M2 tampered-image traffic_signal/easy#1 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/easy#2 
+  KILLED   M2 tampered-image traffic_signal/easy#2 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/easy#3 
+  KILLED   M2 tampered-image traffic_signal/easy#3 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/medium#0 
+  KILLED   M2 tampered-image traffic_signal/medium#0 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/medium#1 
+  KILLED   M2 tampered-image traffic_signal/medium#1 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/medium#2 
+  KILLED   M2 tampered-image traffic_signal/medium#2 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/medium#3 
+  KILLED   M2 tampered-image traffic_signal/medium#3 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/hard#0 
+  KILLED   M2 tampered-image traffic_signal/hard#0 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/hard#1 
+  KILLED   M2 tampered-image traffic_signal/hard#1 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/hard#2 
+  KILLED   M2 tampered-image traffic_signal/hard#2 (pixels now say None)
+  KILLED   M1 wrong-key traffic_signal/hard#3 
+  KILLED   M2 tampered-image traffic_signal/hard#3 (pixels now say None)
+  KILLED   M1 wrong-key obstacle_zone/easy#0 
+  KILLED   M2 tampered-image obstacle_zone/easy#0 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/easy#1 
+  KILLED   M2 tampered-image obstacle_zone/easy#1 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/easy#2 
+  KILLED   M2 tampered-image obstacle_zone/easy#2 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/easy#3 
+  KILLED   M2 tampered-image obstacle_zone/easy#3 (pixels now say 'centre')
+  KILLED   M1 wrong-key obstacle_zone/medium#0 
+  KILLED   M2 tampered-image obstacle_zone/medium#0 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/medium#1 
+  KILLED   M2 tampered-image obstacle_zone/medium#1 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/medium#2 
+  KILLED   M2 tampered-image obstacle_zone/medium#2 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/medium#3 
+  KILLED   M2 tampered-image obstacle_zone/medium#3 (pixels now say 'centre')
+  KILLED   M1 wrong-key obstacle_zone/hard#0 
+  KILLED   M2 tampered-image obstacle_zone/hard#0 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/hard#1 
+  KILLED   M2 tampered-image obstacle_zone/hard#1 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/hard#2 
+  KILLED   M2 tampered-image obstacle_zone/hard#2 (pixels now say 'none')
+  KILLED   M1 wrong-key obstacle_zone/hard#3 
+  KILLED   M2 tampered-image obstacle_zone/hard#3 (pixels now say 'none')
+  KILLED   M1 wrong-key nearest_object/easy#0 
+  KILLED   M2 tampered-image nearest_object/easy#0 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/easy#1 
+  KILLED   M2 tampered-image nearest_object/easy#1 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/easy#2 
+  KILLED   M2 tampered-image nearest_object/easy#2 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/easy#3 
+  KILLED   M2 tampered-image nearest_object/easy#3 (pixels now say 'dog')
+  KILLED   M1 wrong-key nearest_object/medium#0 
+  KILLED   M2 tampered-image nearest_object/medium#0 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/medium#1 
+  KILLED   M2 tampered-image nearest_object/medium#1 (pixels now say 'dog')
+  KILLED   M1 wrong-key nearest_object/medium#2 
+  KILLED   M2 tampered-image nearest_object/medium#2 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/medium#3 
+  KILLED   M2 tampered-image nearest_object/medium#3 (pixels now say 'pole')
+  KILLED   M1 wrong-key nearest_object/hard#0 
+  KILLED   M2 tampered-image nearest_object/hard#0 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/hard#1 
+  KILLED   M2 tampered-image nearest_object/hard#1 (pixels now say 'pole')
+  KILLED   M1 wrong-key nearest_object/hard#2 
+  KILLED   M2 tampered-image nearest_object/hard#2 (pixels now say 'bin')
+  KILLED   M1 wrong-key nearest_object/hard#3 
+  KILLED   M2 tampered-image nearest_object/hard#3 (pixels now say 'bin')
+  KILLED   M1 wrong-key people_count/easy#0 
+  KILLED   M2 tampered-image people_count/easy#0 (pixels now say '3')
+  KILLED   M1 wrong-key people_count/easy#1 
+  KILLED   M2 tampered-image people_count/easy#1 (pixels now say '4')
+  KILLED   M1 wrong-key people_count/easy#2 
+  KILLED   M2 tampered-image people_count/easy#2 (pixels now say '2')
+  KILLED   M1 wrong-key people_count/easy#3 
+  KILLED   M2 tampered-image people_count/easy#3 (pixels now say '3')
+  KILLED   M1 wrong-key people_count/medium#0 
+  KILLED   M2 tampered-image people_count/medium#0 (pixels now say '7')
+  KILLED   M1 wrong-key people_count/medium#1 
+  KILLED   M2 tampered-image people_count/medium#1 (pixels now say '7')
+  KILLED   M1 wrong-key people_count/medium#2 
+  KILLED   M2 tampered-image people_count/medium#2 (pixels now say '4')
+  KILLED   M1 wrong-key people_count/medium#3 
+  KILLED   M2 tampered-image people_count/medium#3 (pixels now say '4')
+  KILLED   M1 wrong-key people_count/hard#0 
+  KILLED   M2 tampered-image people_count/hard#0 (pixels now say '8')
+  KILLED   M1 wrong-key people_count/hard#1 
+  KILLED   M2 tampered-image people_count/hard#1 (pixels now say '7')
+  KILLED   M1 wrong-key people_count/hard#2 
+  KILLED   M2 tampered-image people_count/hard#2 (pixels now say '11')
+  KILLED   M1 wrong-key people_count/hard#3 
+  KILLED   M2 tampered-image people_count/hard#3 (pixels now say '8')
+  KILLED   M1 wrong-key bus_number/easy#0 
+  KILLED   M2 tampered-image bus_number/easy#0 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/easy#1 
+  KILLED   M2 tampered-image bus_number/easy#1 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/easy#2 
+  KILLED   M2 tampered-image bus_number/easy#2 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/easy#3 
+  KILLED   M2 tampered-image bus_number/easy#3 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/medium#0 
+  KILLED   M2 tampered-image bus_number/medium#0 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/medium#1 
+  KILLED   M2 tampered-image bus_number/medium#1 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/medium#2 
+  KILLED   M2 tampered-image bus_number/medium#2 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/medium#3 
+  KILLED   M2 tampered-image bus_number/medium#3 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/hard#0 
+  KILLED   M2 tampered-image bus_number/hard#0 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/hard#1 
+  KILLED   M2 tampered-image bus_number/hard#1 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/hard#2 
+  KILLED   M2 tampered-image bus_number/hard#2 (pixels now say None)
+  KILLED   M1 wrong-key bus_number/hard#3 
+  KILLED   M2 tampered-image bus_number/hard#3 (pixels now say None)
+  KILLED   M1 wrong-key steps_count/easy#0 
+  KILLED   M2 tampered-image steps_count/easy#0 (pixels now say '5')
+  KILLED   M1 wrong-key steps_count/easy#1 
+  KILLED   M2 tampered-image steps_count/easy#1 (pixels now say '5')
+  KILLED   M1 wrong-key steps_count/easy#2 
+  KILLED   M2 tampered-image steps_count/easy#2 (pixels now say '4')
+  KILLED   M1 wrong-key steps_count/easy#3 
+  KILLED   M2 tampered-image steps_count/easy#3 (pixels now say '5')
+  KILLED   M1 wrong-key steps_count/medium#0 
+  KILLED   M2 tampered-image steps_count/medium#0 (pixels now say '6')
+  KILLED   M1 wrong-key steps_count/medium#1 
+  KILLED   M2 tampered-image steps_count/medium#1 (pixels now say '7')
+  KILLED   M1 wrong-key steps_count/medium#2 
+  KILLED   M2 tampered-image steps_count/medium#2 (pixels now say '5')
+  KILLED   M1 wrong-key steps_count/medium#3 
+  KILLED   M2 tampered-image steps_count/medium#3 (pixels now say '7')
+  KILLED   M1 wrong-key steps_count/hard#0 
+  KILLED   M2 tampered-image steps_count/hard#0 (pixels now say '13')
+  KILLED   M1 wrong-key steps_count/hard#1 
+  KILLED   M2 tampered-image steps_count/hard#1 (pixels now say '9')
+  KILLED   M1 wrong-key steps_count/hard#2 
+  KILLED   M2 tampered-image steps_count/hard#2 (pixels now say '9')
+  KILLED   M1 wrong-key steps_count/hard#3 
+  KILLED   M2 tampered-image steps_count/hard#3 (pixels now say '9')
+  KILLED   M3 oracle-must-score-100 (oracle=100%)
+  KILLED   M4 wrong-model-must-score-0 (wrong=0%)
+  KILLED   M5 broken-scorer-detected (broken scorer gives wrong answers 100%)
+  KILLED   P parse 'Green.' (got 'green', expected 'green')
+  KILLED   P parse '**Centre**' (got 'centre', expected 'centre')
+  KILLED   P parse 'center' (got 'centre', expected 'centre')
+  KILLED   P parse 'There are seven people.' (got '7', expected '7')
+  KILLED   P parse 'Route 413' (got '413', expected '413')
+  KILLED   P parse 'red or green' (got None, expected None)
+mutation score: 153/153 killed (100.0%)
