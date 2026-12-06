@@ -15,7 +15,7 @@ def safe(name):
     return re.sub(r"[^A-Za-z0-9._-]+", "_", name)
 
 
-def run(task_dir, model_spec, out_dir="results", limit=None, sleep=0.0, log=print):
+def run(task_dir, model_spec, out_dir="results", limit=None, sleep=0.0, log=print, enhance=False):
     tasks = factory.load(task_dir)
     if limit:
         # balanced subset: round-robin over (family, difficulty) cells
@@ -32,7 +32,7 @@ def run(task_dir, model_spec, out_dir="results", limit=None, sleep=0.0, log=prin
     model = get_model(model_spec)
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    path = out / f"{safe(model.name)}.jsonl"
+    path = out / f"{safe(model.name)}{'_enhanced' if enhance else ''}.jsonl"
     done = set()
     if path.exists():
         done = {json.loads(l)["id"] for l in path.read_text().splitlines() if l.strip()}
@@ -43,7 +43,16 @@ def run(task_dir, model_spec, out_dir="results", limit=None, sleep=0.0, log=prin
                 continue
             t0 = time.time()
             try:
-                resp = model.ask(str(Path(task_dir) / t["image"]), t["question"], t)
+                img_path = str(Path(task_dir) / t["image"])
+                if enhance:   # EYEDENTIFY camera-fix layer before the model sees the frame
+                    from PIL import Image
+                    from .enhance import enhance as _enh
+                    ep = Path(task_dir) / "enhanced" / Path(t["image"]).name
+                    ep.parent.mkdir(exist_ok=True)
+                    if not ep.exists():
+                        _enh(Image.open(img_path)).save(ep, quality=95)
+                    img_path = str(ep)
+                resp = model.ask(img_path, t["question"], t)
                 err = None
             except Exception as e:  # keep going; record the failure
                 resp, err = None, f"{type(e).__name__}: {e}"[:300]

@@ -42,7 +42,7 @@ def cmd_validate(a):
 
 
 def cmd_evaluate(a):
-    p = evaluate.run(a.tasks, a.model, a.results, a.limit, a.sleep)
+    p = evaluate.run(a.tasks, a.model, a.results, a.limit, a.sleep, enhance=a.enhance)
     print(f"results -> {p}")
 
 
@@ -82,7 +82,7 @@ def main():
     g = sp.add_parser("generate"); g.add_argument("--out", default="tasks"); g.add_argument("--per-cell", type=int, default=5); g.add_argument("--seed", type=int, default=42); g.set_defaults(f=cmd_generate)
     v = sp.add_parser("validate"); v.add_argument("--tasks", default="tasks"); v.set_defaults(f=cmd_validate)
     e = sp.add_parser("evaluate"); e.add_argument("--tasks", default="tasks"); e.add_argument("--model", required=True)
-    e.add_argument("--results", default="results"); e.add_argument("--limit", type=int); e.add_argument("--sleep", type=float, default=0.0); e.set_defaults(f=cmd_evaluate)
+    e.add_argument("--results", default="results"); e.add_argument("--limit", type=int); e.add_argument("--sleep", type=float, default=0.0); e.add_argument("--enhance", action="store_true", help="apply the camera-fix layer first"); e.set_defaults(f=cmd_evaluate)
     r = sp.add_parser("report"); r.add_argument("--tasks", default="tasks"); r.add_argument("--results", default="results"); r.add_argument("--out", default="report"); r.set_defaults(f=cmd_report)
     s = sp.add_parser("selftest"); s.add_argument("--out", default="logs"); s.set_defaults(f=cmd_selftest)
     d = sp.add_parser("demo"); d.add_argument("--per-cell", type=int, default=5); d.set_defaults(f=cmd_demo)
