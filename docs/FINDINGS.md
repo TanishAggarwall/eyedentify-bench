@@ -54,3 +54,27 @@
   size (`--per-cell`), limited only by API budget and time.
 * One model evaluated in this run; the multi-model leaderboard is the next step.
 * Synthetic scenes are cleaner than real streets, so these error rates are a lower bound.
+
+## Improvement experiment: camera-fix pre-processing (`eyebench/enhance.py`)
+
+Based on finding 2, we added an on-device "camera-fix" layer that runs before the frame reaches the model:
+total-variation denoising, contrast stretch with automatic gamma (low light and glare), mild horizontal
+Richardson-Lucy deblurring (walking blur) and unsharp masking. It uses only the image, never the answer.
+(A zoomed LED-display crop was prototyped and dropped: it missed dim displays and fired on red traffic lights.)
+
+**Protocol.** 12 *unseen* hard tasks (`bus_number-hard-003…008`, `steps_count-hard-003…008`). The model answered all
+12 raw images (shuffled), then all 12 enhanced images (shuffled again), with the answer key hidden throughout.
+Raw data: `results/experiments/enhance_raw_vs_enhanced.json`. Run it on any model with `evaluate --enhance`.
+
+| Hard tier | Raw | Enhanced |
+|---|---|---|
+| steps_count | 5/6 (mean count error 0.17) | **6/6** (error 0) |
+| bus_number | 1/6 | 1/6 |
+| Total | 6/12 | **7/12** |
+
+**What it shows.** Enhancement fixes *counting* under low light and blur; the one miscount was corrected.
+It does **not** fix *reading*. The bus errors are digit-segmentation failures: 204 read as 2104, 818 as 18,
+1237 as 4237, 2108 as 2106. Restoring pixels is not enough when 7-segment digits blur into each other. For
+EYEDENTIFY's reading mode this points to a different mitigation: a sharpness gate that makes the glasses say
+"I can't read it, please move closer" instead of speaking a confident wrong number, plus multi-frame voting.
+Small sample (n = 6 per family), so the counting gain is indicative only.
