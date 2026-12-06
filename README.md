@@ -21,7 +21,9 @@ standalone project; it does not modify the EYEDENTIFY app.
 | oracle (pipeline sanity check) | 180 | 100% | 0% | 100% |
 
 Easy and medium were perfect; **reading bus numbers under motion blur failed 3/3** and a hard staircase was
-**under-counted (unsafe)**. Full analysis: [docs/FINDINGS.md](docs/FINDINGS.md). Validation: [docs/VALIDATION.md](docs/VALIDATION.md).
+**under-counted (unsafe)**.
+
+**Improvement:** an on-device camera-fix layer (`eyebench/enhance.py`, `evaluate --enhance`) raised hard-tier steps counting from 5/6 to **6/6** on unseen tasks, but did not fix blurred bus-number reading (1/6 → 1/6), which needs a sharpness gate and abstention instead. Full analysis: [docs/FINDINGS.md](docs/FINDINGS.md). Validation: [docs/VALIDATION.md](docs/VALIDATION.md).
 
 ## Task families (each maps to an EYEDENTIFY mode)
 
